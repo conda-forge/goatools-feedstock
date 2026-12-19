@@ -1,6 +1,6 @@
 {% set name = "goatools" %}
-{% set version = "1.6.9" %}
-{% set sha256 = "8f1c3511cecef1bd53d401e0635e22a3f5c80e33102dbbfeb0346fd9dc10313a" %}
+{% set version = "1.6.10" %}
+{% set sha256 = "fe589a0e7c36dcd864d860d10873e2202748b2bb79d6c56d5234770191541d76" %}
 
 package:
   name: {{ name }}
